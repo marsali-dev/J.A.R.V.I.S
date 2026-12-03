@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07111d">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>J.A.R.V.I.S</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>J.A.R.V.I.S</h1>
+  <div><button class="ib" id="vz" title="Ligar ou desligar a voz do assistente" aria-label="Voz do assistente">🔊</button><button class="ib" id="gear" title="Configurar IAs" aria-label="Configurar IAs">⚙</button></div>
+</header>
+<main id="log"><div class="hi" id="hi">Toque no círculo e fale. Se ainda não configurou, abra a engrenagem e preencha o endereço do seu Worker.</div></main>
+<footer>
+  <button id="orb" aria-label="Falar com o assistente">🎙</button>
+  <form id="f"><input id="in" placeholder="Ou escreva aqui" autocomplete="off"><button class="go" type="submit">Enviar</button></form>
+</footer>
+
+<section id="cfg" hidden>
+  <h2>Cérebro do J.A.R.V.I.S</h2>
+  <p>Endereço e senha do seu Worker. As chaves das IAs ficam no Worker, não aqui.</p>
+  <div class="row">
+    <input type="text" id="cu" placeholder="https://jarvis.seu-usuario.workers.dev" autocapitalize="off" spellcheck="false">
+    <input type="password" id="ct" placeholder="Senha do app (TOKEN)" autocomplete="off">
+  </div>
+  <h2>Voz</h2>
+  <div class="row"><label><input type="checkbox" id="cp"> Voz premium (ElevenLabs). Se a cota acabar ou falhar, usa a voz do aparelho.</label></div>
+  <h2>Atalhos do iPhone</h2>
+  <p>Um nome por linha, exatamente como no app Atalhos. O J.A.R.V.I.S só executa os que estiverem aqui.</p>
+  <div class="row"><textarea id="cs" rows="4" autocapitalize="off" spellcheck="false" placeholder="Luz da sala&#10;Modo cinema"></textarea></div>
+  <h2>Memórias</h2>
+  <p>O que ele sabe sobre você, um item por linha. Fica só neste aparelho e você pode editar ou apagar.</p>
+  <div class="row"><textarea id="cm" rows="5"></textarea></div>
+  <div class="bar"><button id="clr">Limpar conversa</button><button class="go" id="sv">Salvar</button></div>
+</section>
+
+<script src="script.js" type="module"></script>
+</body>
+</html>
